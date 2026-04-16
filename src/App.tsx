@@ -29,7 +29,7 @@ const AGENT_LOGOS = [
 
 const NPMJS_URL = 'https://www.npmjs.com/package/design-skill-os';
 const GITHUB_REPO_URL = 'https://github.com/frhscopex/design-skill-os';
-const DEMO_PREVIEW_URL = '#/';
+const DEMO_PREVIEW_URL = 'https://blessings-frhscopexs-projects.vercel.app/';
 const PROTOCOL_ROUTE = '#/protocol';
 const INITIALIZE_ROUTE = '#/initialize';
 const CURRICULUM_ROUTE = '#/curriculum';
@@ -373,7 +373,7 @@ const DemoShowcase = () => (
                 <div className="demo-section__preview">
                     <div className="demo-section__preview-topbar">
                         <span></span><span></span><span></span>
-                        <div className="demo-section__preview-url">blessings.local/home</div>
+                        <div className="demo-section__preview-url">blessings-frhscopexs-projects.vercel.app</div>
                     </div>
                     <div className="demo-section__preview-frame">
                         <img src={blessingsDemoHero} alt="Blessings website preview" />
