@@ -29,7 +29,7 @@ const AGENT_LOGOS = [
 
 const NPMJS_URL = 'https://www.npmjs.com/package/design-skill-os';
 const GITHUB_REPO_URL = 'https://github.com/frhscopex/design-skill-os';
-const DEMO_PREVIEW_URL = 'https://blessings-frhscopexs-projects.vercel.app/';
+const DEMO_PREVIEW_URL = 'https://frhscopex.github.io/blessings/';
 const PROTOCOL_ROUTE = '#/protocol';
 const INITIALIZE_ROUTE = '#/initialize';
 const CURRICULUM_ROUTE = '#/curriculum';
@@ -362,18 +362,20 @@ const DemoShowcase = () => (
                 <div className="hero__eyebrow"><span className="hero__eyebrow-dot"></span>Implementation Demo</div>
                 <h2 className="demo-section__title">Blessings Restaurant <em>Demo.</em></h2>
                 <p className="demo-section__subtitle">
-                    Demo image is ready. Send me your link and I will attach it here.
+                    Explore the live Blessings Food Café website built with Design Skill OS.
                 </p>
-                <div className="demo-section__proof">Link target pending.</div>
+                <div className="demo-section__proof">Opens public demo in a new window.</div>
             </div>
             <a
                 href={DEMO_PREVIEW_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="demo-section__preview-link"
             >
                 <div className="demo-section__preview">
                     <div className="demo-section__preview-topbar">
                         <span></span><span></span><span></span>
-                        <div className="demo-section__preview-url">blessings-frhscopexs-projects.vercel.app</div>
+                        <div className="demo-section__preview-url">frhscopex.github.io/blessings</div>
                     </div>
                     <div className="demo-section__preview-frame">
                         <img src={blessingsDemoHero} alt="Blessings website preview" />
@@ -381,10 +383,10 @@ const DemoShowcase = () => (
                     <div className="demo-section__preview-badges">
                         <span>Live UI</span>
                         <span>Restaurant Landing</span>
-                        <span>Same Site Route</span>
+                        <span>Opens New Window</span>
                     </div>
                     <div className="demo-section__preview-overlay">
-                        <span>Attach Demo Link</span>
+                        <span>Open Live Demo</span>
                     </div>
                 </div>
             </a>
